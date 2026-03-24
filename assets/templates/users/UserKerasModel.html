@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block contents %}
+
+<div class="container">
+    <h2>Emotion Detection using Keras Model</h2>
+
+    <p>The system analyzes facial expressions and predicts the emotional state of the user.</p>
+
+    <h3>Detected Emotion Result</h3>
+
+    <p>Emotion: {{ emotion }}</p>
+    <p>Stress Level: {{ stress }}</p>
+
+</div>
+
+{% endblock %}

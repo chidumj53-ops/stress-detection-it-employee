@@ -1,0 +1,49 @@
+{% extends 'users/userbase.html' %}
+{% load static %}
+
+{% block contents %}
+
+<div class="home">
+    <div class="container">
+
+        <div class="row">
+            <div class="col text-center">
+
+                <h2>Stress Detection in IT Professionals</h2>
+                <h4>Live Emotion Detection using Keras Model</h4>
+
+                <br>
+
+                <!-- CAMERA STREAM -->
+                <div style="
+                    background:white;
+                    padding:20px;
+                    border-radius:10px;
+                    width:720px;
+                    margin:auto;
+                    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+                ">
+
+                    <h3>Live Camera Feed</h3>
+
+                    <img 
+                        src="{% url 'video_feed' %}" 
+                        width="700"
+                        style="border-radius:10px;"
+                    >
+
+                </div>
+
+                <br>
+
+                <p>
+                    <b>Emotion Detection Running...</b>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
